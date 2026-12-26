@@ -1,10 +1,9 @@
-# Sutra beta
+# Sutra
 
 Releases and tutorials for **Sutra**, one IDE for SwiftUI, Jetpack Compose, Flutter and Compose Multiplatform.
 
 **[Watch the tutorials →](https://anil291987.github.io/sutra-beta/)** Each feature has a short video, recorded in the app, and the steps to try it.
-Sutra is in public beta on macOS; builds are published on this repo's Releases page. Sutra's source code is
-private; this repo holds what's published from it.
+Sutra builds are published on this repo's Releases page. Sutra's source code is private; this repo holds what's published from it.
 
 ## iOS
 
